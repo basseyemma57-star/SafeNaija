@@ -1,0 +1,78 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SafeNaija - Stay Safe</title>
+  <link rel="stylesheet" href="style.css" type="text/css" media="all" />
+</head><body>
+  <header>
+    <div class="container">
+      <h1>SafeNaija</h1>
+      <p class="tagline">Report Crime. Stay Safe. Stay Informed.</p>
+      <nav>
+        <a href="#report">Report Crime</a>
+        <a href="#alerts">Crime Alerts</a>
+        <a href="#contacts">Emergency Contacts</a>
+        <a href="#tips">Safety Tips</a>
+      </nav>
+    </div>
+  </header>  <section class="hero">
+    <div class="container">
+      <h2>Be the Voice Against Crime</h2>
+      <p>Report incidents anonymously and help make Nigeria safer.</p>
+      <button onclick="document.getElementById('report').scrollIntoView({ behavior: 'smooth' })">Report Now</button>
+    </div>
+  </section>  <section class="section" id="report">
+    <div class="container">
+      <h2>Report Crime</h2>
+      <form class="report-form">
+        <div class="form-grid">
+          <div class="form-box">
+            <label for="datetime">Date & Time</label>
+            <input type="datetime-local" id="datetime" name="datetime" required>
+          </div>
+          <div class="form-box">
+            <label for="location">Location</label>
+            <input type="text" id="location" name="location" placeholder="Enter location" required>
+          </div>
+        </div>
+        <div class="full-width">
+          <label for="description">Description</label>
+          <textarea id="description" name="description" rows="5" placeholder="Describe the incident..." required></textarea>
+        </div>
+        <button type="submit">Submit Report</button>
+      </form>
+    </div>
+  </section>  <section class="section section-alt" id="alerts">
+    <div class="container">
+      <h2>Recent Crime Alerts</h2>
+      <ul class="alerts">
+        <li>🔴 Armed Robbery - Ikeja, Lagos (2 hours ago)</li>
+        <li>🔴 Kidnapping - Kaduna South (Yesterday)</li>
+        <li>🔴 Car Theft - Gwarinpa, Abuja (3 days ago)</li>
+      </ul>
+    </div>
+  </section>  <section class="section" id="contacts">
+    <div class="container">
+      <h2>Emergency Contacts</h2>
+      <ul>
+        <li>📞 Nigeria Police: 112</li>
+        <li>📞 Lagos Emergency Line: 767</li>
+        <li>📞 NSCDC: 0803 595 4096</li>
+        <li>📞 FRSC: 122</li>
+      </ul>
+    </div>
+  </section>  <section class="section section-alt" id="tips">
+    <div class="container">
+      <h2>Safety Tips</h2>
+      <ul>
+        <li>Stay alert, especially at night and in isolated areas.</li>
+        <li>Don’t share your location publicly on social media.</li>
+        <li>Have emergency contacts saved and accessible.</li>
+        <li>Report suspicious behavior anonymously.</li>
+      </ul>
+    </div>
+  </section>  <footer>
+    <p>&copy; 2025 SafeNaija. All rights reserved.</p>
+  </footer>
+</body>
+</html>
